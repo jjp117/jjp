@@ -55,7 +55,7 @@ JJP 为项目自定义私有容器格式，文件结构由作者自行定义，�
 > 网页版：https://jjp-c3e.pages.dev/
 
 ## ⚠️ 浏览器兼容提示
-依赖 Web Crypto API。老旧浏览器（macOS 10.13 Safari 11等）WebCrypto实现存在缺陷，大文件加密会失败。推荐使用新版Chrome、Firefox，或使用PakePlus v0.2.13打包的桌面客户端。
+依赖 Web Crypto API。老旧浏览器（Safari 等）WebCrypto实现存在缺陷，大文件加密会失败。推荐使用新版Chrome、Firefox，或使用桌面客户端。
 
 ## 安全性说明
 JJP 提供的是常规强度的对称加密，能够有效防止文件被随意查看。但 JJP 并非商业级或军事级加密方案，不适合用于保护企业机密、政府数据、金融信息或其他高价值敏感内容。
