@@ -5,7 +5,7 @@
 <p align="center">
 <img src="https://jjp-c3e.pages.dev/1.png" width="300"/>
 </p>
-<h1 align="center">JJP · Self-developed Private Encryption Container Specification</h1>
+<h1 align="center">JJP · Self-developed Private Encryption Container</h1>
 <p align="center">
 Built as static web page. All calculations run locally inside browser sandbox. No user files will be uploaded to remote servers.
 </p>
@@ -56,8 +56,6 @@ JJP is a custom private container format defined by the author. Full specificati
 Open the web page to start. Drag files into the page and enter your password to generate a `.jjp` container. Drag the `.jjp` container into the page and input the same password to restore the original file. No installation, no registration, and internet access is not required.
 > Web Address: https://jjp-c3e.pages.dev/
 
-## ⚠️ Browser Compatibility Notice
-Requires Web Crypto API. Old browsers (Safari 11 on macOS 10.13 High Sierra) have incomplete WebCrypto implementation and may fail while processing large files. Recommended browsers: Chrome / Firefox. You can also use desktop clients packaged by PakePlus v0.2.13.
 
 ## Security Statement
 JJP provides standard symmetric encryption to prevent casual inspection of your files. It is NOT enterprise-grade or military-grade encryption. Do NOT use it for corporate secrets, government data, financial records or other high-value confidential information.
@@ -72,7 +70,4 @@ Personal file packaging, small-scale file sharing, basic privacy protection for 
 - Large files may trigger memory limits on older browsers
 - AES-GCM has a maximum single-encryption data size limit
 - The entire `.jjp` file must be fully loaded before decryption; streaming random access is not supported
-
-## Open Source Information
-The primary release form is a static web page. Desktop clients can be packaged with PakePlus. There is no native CLI version. The web frontend is open-source; press F12 in your browser to view the source code and implementation.
 
