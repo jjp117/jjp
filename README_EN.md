@@ -68,6 +68,3 @@ Personal file packaging, small-scale file sharing, basic privacy protection for 
 
 ## Known Limitations
 - Large files may trigger memory limits on older browsers
-- AES-GCM has a maximum single-encryption data size limit
-- The entire `.jjp` file must be fully loaded before decryption; streaming random access is not supported
-
